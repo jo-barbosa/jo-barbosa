@@ -66,7 +66,8 @@ Before moving into software, I spent more than 8 years at IKEA Industry, where I
 - 🎨 **Frontend:** Angular 22 (TypeScript) SPA with Angular Material and a 3D configurator (Three.js) that syncs ingredients and allergen alerts.
 - 🧪 **Testing:** end-to-end tests with Playwright through the UI against the real API and PostgreSQL, in CI and before each deployment, plus JUnit and Vitest suites.
 - 🚢 **Deployment:** Docker Compose and nginx on a Debian VM, where each version is validated in a throwaway stack before release, with a rollback script.
-- 🛠️ **Stack & Practices:** Java 25, Spring Boot 4, PostgreSQL, Docker, nginx, CI/CD (GitHub Actions), JUnit, Vitest, Playwright.
+- 🤖 **Workflow:** developed with AI coding agents (Claude Code) in a spec-first workflow, with custom sub-agents for coding, review and tests, skills and MCP. Every change is reviewed and tested before merging.
+- 🛠️ **Stack & Practices:** Java 25, Spring Boot 4, PostgreSQL, Docker, nginx, CI/CD (GitHub Actions), JUnit, Vitest, Playwright, Claude Code.
 
 #### [✈️ AISafe - Flight Management System](https://github.com/jo-barbosa/AIsafe-app)
 *Flight management backend with domain validation and a simulation engine (Feb. 2026 – Jun. 2026).*
